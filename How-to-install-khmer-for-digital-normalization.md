@@ -12,7 +12,7 @@
 
 
 ####Install virtualenv into our new local python install
-1. wget https://pypi.python.org/packages/source/v/virtualenv/virtualenv13.0.3.tar.gz#md5=cd2043ea72448d65dcc54d33744c2214
+1. wget https://pypi.python.org/packages/source/v/virtualenv/virtualenv13.0.3.tar.gz
 2. tar -zxvf virtualenv-13.0.3.tar.gz
 3. cd virtualenv-13.0.3
 4. ../python2.7/bin/python2.7 setup.py build
