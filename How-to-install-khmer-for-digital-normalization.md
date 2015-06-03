@@ -1,4 +1,4 @@
-### Installing [Khmer](https://github.com/dib-lab/khmer) in a virtual environment
+### Installing [khmer](https://github.com/dib-lab/khmer) in a virtual environment
 **Background Info**  Our campus servers only have python 2.6 installed and we as users don't have sudo access.  We need to build a local install of python 2.7.9 (or better) and then create a virtual environment to install our software into.  Once the virtual environment is built we can install khmer.
 
 ####Install a local python 2.7
